@@ -1,0 +1,29 @@
+{
+  "inv_001_acme.png": {
+    "invoice_no": "INV-2026-0001",
+    "vendor_name": "Acme Corporation",
+    "invoice_date": "2026-12-15",
+    "due_date": "2027-01-15",
+    "total_amount": 2200.00,
+    "tax_amount": 200.00,
+    "currency": "USD"
+  },
+  "inv_002_beta.png": {
+    "invoice_no": "INV-2026-0002",
+    "vendor_name": "Beta Solutions Ltd",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "total_amount": 1080.00,
+    "tax_amount": 80.00,
+    "currency": "EUR"
+  },
+  "inv_003_missing_fields.png": {
+    "invoice_no": null,
+    "vendor_name": null,
+    "invoice_date": "2026-10-05",
+    "due_date": null,
+    "total_amount": 999.99,
+    "tax_amount": null,
+    "currency": "USD"
+  }
+}

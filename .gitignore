@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 数据库
+*.db
+*.sqlite3
+
+# 上传与导出产物
+uploads/
+*.xlsx
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+Thumbs.db
+.DS_Store
+
+# 环境变量
+.env
