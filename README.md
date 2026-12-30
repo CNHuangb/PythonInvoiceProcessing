@@ -1,5 +1,7 @@
 # InvoiceFlow
 
+中文 | [English](README.en.md)
+
 小商家发票自动处理原型：上传 PDF / 扫描件 → OCR 提取 → 校验 → 查重 → 审核看板 → 导出 Excel/CSV。
 
 ## 技术栈
@@ -64,7 +66,14 @@ Swagger 文档：http://127.0.0.1:8000/docs
 python -m streamlit run app/dashboard/app.py --server.port 8501
 ```
 
-看板地址：http://localhost:8501
+看板地址：http://localhost:8501（侧边栏可切换 中文 / English）
+
+## 支持的发票格式
+
+- 英文格式发票（`Invoice No:`、`Invoice Date:`、`Grand Total:`）
+- 中国增值税专用发票（`发票号码`、`开票日期`、`价税合计（小写）`）
+- 扫描件 / 图片：走 Tesseract OCR
+- 原生 PDF：走 pdfplumber 文本层
 
 ## 运行测试
 
